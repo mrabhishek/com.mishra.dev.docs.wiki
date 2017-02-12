@@ -10,7 +10,10 @@ Any com.mishra.dev* project will ideally include both com.mishra.dev.root and co
 
 Download [git-client](https://git-scm.com/downloads).
 
-Go to terminal or git bash command prompt (if you are on Windows). Run command: git --version
+Go to terminal or git bash command prompt (if you are on Windows). 
+Run command: 
+
+`git --version`
 
 [Use git setup guide for Github](https://help.github.com/articles/connecting-to-github-with-ssh/)
 
