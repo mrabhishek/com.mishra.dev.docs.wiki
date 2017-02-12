@@ -1,4 +1,4 @@
-``## Code organization.
+## Code organization.
 
 com.mishra.dev.root has the root POM. All dependencies and their versions should be defined here. This project should be referenced in all com.mishra.dev* projects.
 
