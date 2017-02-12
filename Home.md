@@ -1,1 +1,3 @@
-Welcome to the com.mishra.dev.docs wiki!
+Developers getting started -
+
+https://github.com/mrabhishek/com.mishra.dev.docs/wiki/Developer-guidelines
