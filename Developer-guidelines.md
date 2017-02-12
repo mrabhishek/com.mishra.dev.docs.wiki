@@ -24,7 +24,11 @@ Typically it requires you to 1. Create a key-pair 2. Upload the public key on gi
 
 Once your github access is setup- do the following from terminal/git bash.
 
-Clone a repository - example: git clone git@github.com:mrabhishek/com.mishra.dev.root.git
+Clone a repository. This means you are downloading a local copy of source code from source control (Github). 
+
+For cloning, go to terminal or git bash and do the following. 
+
+`git clone git@github.com:mrabhishek/com.mishra.dev.root.git`
 
 Create a local branch for your changes.
 
