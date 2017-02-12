@@ -38,6 +38,8 @@ git checkout -b "branch-name" e.g.
 
 Now make changes to a file.
 
+Find IntelliJ starter [here](https://github.com/mrabhishek/com.mishra.dev.docs/wiki/Quick-Starter-for-IntelliJ-Idea.).
+
 Find changes in your repository -
 
 `git status`
